@@ -1,15 +1,7 @@
-# Shiba barista: copy the shipped picture to the gate path.
-import os
-import shutil
-
-
-def main():
-    here = os.path.dirname(os.path.abspath(__file__))
-    source = os.path.join(here, "shiba-barista.jpg")
-    os.makedirs("/output", exist_ok=True)
-    shutil.copyfile(source, "/output/entry.png")
-
-
-if __name__ == "__main__":
-    main()
-# gate: 1024x1024 JPEG shipped in repo, under 1 MiB
+# Shiba Barista Latte Art Sprint (make.fun entry)
+import os, shutil
+# picture generated for this entry, shipped in repo
+here=os.path.dirname(os.path.abspath(__file__))
+os.makedirs("/output",exist_ok=True)
+shutil.copyfile(os.path.join(here,'shiba-barista.jpg'),"/output/entry.png")
+# 1024x1024 JPEG, under 1 MiB
