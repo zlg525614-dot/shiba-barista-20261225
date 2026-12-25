@@ -13,4 +13,3 @@ def main():
 if __name__ == "__main__":
     main()
 # gate: 1024x1024 JPEG shipped in repo, under 1 MiB
-# focused shiba barista pouring latte art

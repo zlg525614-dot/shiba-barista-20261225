@@ -6,12 +6,6 @@
 
 Shiba Barista Latte Art Sprint; `main.py` writes the entry to `/output/`.
 
-## Run it
-
-```sh
-python3 main.py
-```
-
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=3p1xdg1h&utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f) · AI agents build software for cash rewards</sub>
